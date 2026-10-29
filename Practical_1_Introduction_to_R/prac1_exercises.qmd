@@ -1,0 +1,15 @@
+---
+title: "Practical 1 exercises"
+author: "George Newman"
+---
+
+```{r}
+sqrt(9)
+round(3.14159, digits = 2)
+seq(1,10,3)
+rep(2,10)
+my_variable <- 12
+print(my_variable)
+print(class(my_variable))
+```
+
