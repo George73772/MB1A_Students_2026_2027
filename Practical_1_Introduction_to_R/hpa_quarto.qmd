@@ -1,0 +1,13 @@
+---
+title: "HPA"
+author: "George Newman"
+---
+
+```{r}
+sum(180,83,57,45)
+sum(109,157,110,60)
+sum(55,185,31,98)
+
+```
+
+365 regionally elivated genes in the forebrain of humans, 436 in pigs and 369 in mice
